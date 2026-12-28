@@ -2,5 +2,5 @@
 
 Выберите язык инструкции / Choose your language:
 
-* RU [Пошаговая инструкция на русском языке](ubuntu_guide_ru.md)
-* ENG [Step-by-step guide in English](ubuntu_guide_eng.md)
+* RU [Пошаговая инструкция](ubuntu_guide_ru.md)
+* ENG [Step-by-step guide](ubuntu_guide_eng.md)
